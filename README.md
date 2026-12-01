@@ -111,10 +111,10 @@ Esse padrão demonstra como a separação de responsabilidades pode contribuir p
 - Refactoring Guru. Proxy. Disponível em: https://refactoring.guru/pt-br/design-patterns/proxy
 - GAMMA, Erich et al. Design Patterns: Elements of Reusable Object-Oriented Software. Addison-Wesley, 1994.
 
-10. Fontes das imagens
+## 10. Fontes das imagens
 
 Todas as ilustrações da apresentação foram produzidas com auxílio do ChatGPT (OpenAI), em formato vetorial, especificamente para representar a história da barbearia e o padrão Proxy.
 
-11. Apresentação
+## 11. Apresentação
 
-Acessar os slides em PDF
+[Acessar os slides em PDF](./apresentacao-proxy.pdf)
